@@ -54,7 +54,7 @@ export const filtersSchema = z
     condition: enumValue.optional().describe('"new" or "used".'),
     sellerType: enumValue.optional().describe('"private" or "business".'),
     enums: z
-      .record(enumValue)
+      .record(z.string(), enumValue)
       .optional()
       .describe(
         'Any other enum filter, keyed by its short name from otomoto_filter_options, e.g. ' +

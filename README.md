@@ -40,7 +40,7 @@ https://github.com/Flopsstuff/otomoto-mcp/blob/main/docs/install-with-an-agent.m
 the prerequisites, builds, attaches the server to your client without overwriting its config,
 and verifies the connection.
 
-**By hand** (Node 20 or newer):
+**By hand** (Node 22.23.4+, 24.22.1+ or 26.12.1+):
 
 ```bash
 git clone https://github.com/Flopsstuff/otomoto-mcp.git && cd otomoto-mcp
@@ -278,9 +278,10 @@ and refused for page 2 onwards and for multi-page statistics.
 
 ## Development
 
-Running the server needs Node 20 or newer. Developing needs **Node 22.18+ or 23.6+**: the tests
-and scripts run the `.ts` sources directly through Node's built-in type stripping, with no
-ts-node or tsx.
+Running and developing both need **Node 22.23.4+, 24.22.1+ or 26.12.1+**. Older lines are end-of-life or
+miss the fix for CVE-2026-111497 (Brotli decoder); 23.x and 25.x will not get it. The tests and
+scripts run the `.ts` sources directly through Node's built-in type stripping, with no ts-node
+or tsx.
 
 ```bash
 npm ci

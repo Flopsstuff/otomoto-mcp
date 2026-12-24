@@ -24,7 +24,7 @@ npm --version
 git --version
 ```
 
-- `node` must be **20 or newer**. If it is missing or older, stop and tell the user; do not
+- `node` must be **22.23.4+, 24.22.1+ or 26.12.1+** (23.x and 25.x do not qualify). If it is missing or older, stop and tell the user; do not
   install or upgrade Node yourself.
 - `npm` and `git` must be present.
 
