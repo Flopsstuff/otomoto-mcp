@@ -23,8 +23,8 @@ npm run smoke        # starts dist/index.js over real stdio and makes ONE live r
 - One test file: `node --test test/filters.test.ts`
 - One test by name: `node --test --test-name-pattern="relevance" test/filters.test.ts`
 - Tests and scripts run the `.ts` sources directly through Node's built-in type stripping (no
-  ts-node/tsx), so they need a Node with type stripping on by default (22.18+/23.6+); the built
-  `dist/` runs on Node 20+. Sources import with `.ts` extensions, which `tsc` rewrites to `.js`.
+  ts-node/tsx); every Node line `engines` allows (22.23.4+, 24.22.1+, 26.12.1+) has it on by
+  default. Sources import with `.ts` extensions, which `tsc` rewrites to `.js`.
 - `.mcp.json` registers `node dist/index.js` as a project MCP server: after changing `src/`,
   run `npm run build` and reconnect the MCP client before trying the tools live.
 - `npm run capture-fixtures` refreshes `test/fixtures/` from live pages (two requests, by hand
